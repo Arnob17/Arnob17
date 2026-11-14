@@ -12,7 +12,7 @@ When not coding, I explore classical Bengali music, poetry, and the fabric of sp
 ---
 
 ## What I Do
-I am a passionate Programmer. I enjoy anything related to programming, Especially I do, Backend Engineering. Although I do create webapps, So identifying myself as a "FullStack Engineer". Besides that I run a organization called "Aloion". Interested in philosophy, literature and related subjects.
+I am a Programmer. I enjoy anything related to programming, Especially I do, Backend Engineering. Although I do create webapps, So identifying myself as a "FullStack Engineer". Besides that I run a organization called "Aloion". Interested in philosophy, literature and related subjects.
 
 </td>
 <td width="35%" align="center" valign="middle">
