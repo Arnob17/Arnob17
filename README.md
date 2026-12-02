@@ -62,6 +62,8 @@ I am a Programmer. I enjoy anything related to programming, Especially I do, Bac
 ## Tools
 ![My Stack](https://skillicons.dev/icons?i=linux,vim,atom,emacs,docker,bash,git)
 
+I use Fedora Linux for my daily drive
+
 ---
 
 </td>
